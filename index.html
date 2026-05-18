@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>CHAUDHARY DECOR - Work Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">CHAUDHARY DECOR - WORK MANAGEMENT</div>
+<div class="login-wrapper" id="login">
+    <div class="box login-box">
+        <h2>Login</h2>
+
+        <select id="roleSelect">
+            <option value="admin">Admin</option>
+            <option value="manager">Manager</option>
+        </select>
+
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="enter()">Login</button>
+    </div>
+</div>
+
+<div id="app" class="hidden">
+
+    <div class="box header-box">
+        <div class="brand">CHAUDHARY DECOR</div>
+
+        <div>
+            <span id="roleLabel"></span><button id="firebaseSaveBtn" onclick="checkFirebaseConnection()">
+    Save
+</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+        <button id="newBtn" onclick="newProject()">New Project</button>
+    </div>
+
+    <div id="projectsDiv" class="projects-grid"></div>
+
+    <div id="projectView" class="hidden"></div>
+
+</div>
+
+<script src="app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script src="app.js"><div class="attendance-wrapper">
+
+    <div class="attendance-scroll">
+
+        <!-- attendance rows -->
+
+        <table class="attendance-table">
+
+            <!-- attendance content -->
+
+        </table>
+
+    </div>
+
+</div></body>
+</html>                                                                                                                
